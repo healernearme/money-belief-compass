@@ -121,6 +121,11 @@
   .progress-fill{height:100%; background:linear-gradient(90deg, var(--accent), var(--accent-strong)); border-radius:99px; transition:width .4s ease;}
   .progress-label{font-family:var(--font-mono); font-variant-numeric:tabular-nums; font-size:.72rem; color:var(--ink-3); white-space:nowrap;}
   .lang-switch{display:flex; align-items:center; gap:4px; flex:none;}
+  .topbar-link{
+    font-family:var(--font-body); font-weight:600; font-size:.85rem; color:var(--ink-2);
+    text-decoration:none; white-space:nowrap; padding:6px 4px; flex:none;
+  }
+  .topbar-link:hover{color:var(--accent-strong);}
   .lang-btn{
     font-size:1rem; line-height:1; padding:5px 7px; border-radius:8px; border:1px solid transparent;
     background:transparent; opacity:.5; transition:all .12s ease;
@@ -509,6 +514,7 @@
         <span class="progress-label" id="progress-label">Section 1 / 14</span>
       </div>
       <span class="person-badge" id="person-badge" hidden></span>
+      <a class="topbar-link" href="blog/index.html">Blog</a>
       <div class="lang-switch" id="lang-switch"></div>
     </div>
   </header>
